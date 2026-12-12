@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25114762.svg)](https://doi.org/10.5281/zenodo.25114762)
+
 # egfr-qsar-matimba
 
 I built this model during the computer-aided drug design bootcamp run by The
